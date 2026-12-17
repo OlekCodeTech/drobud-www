@@ -5,7 +5,6 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { JsonLd, localBusinessSchema } from "@/components/JsonLd";
 import { site } from "@/data/site";
-import { HolidayPopup } from "@/components/HolidayPopup";
 import { CookieBanner } from "@/components/CookieBanner";
 
 const montserrat = Montserrat({
@@ -46,7 +45,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           {children}
         </main>
         <Footer />
-        <HolidayPopup />
         <CookieBanner />
         <JsonLd data={localBusinessSchema()} />
       </body>
