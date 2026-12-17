@@ -203,6 +203,8 @@ export const videos: Video[] = [
   { id: "v02", title: "Wykończenie domów i mieszkań", services: ["wykonczenia-pod-klucz"] },
   { id: "v15", title: "Wykończenie łazienki", services: ["wykonczenia-lazienek"] },
   { id: "v16", title: "Gładzie polimerowe", services: ["gladzie-polimerowe"] },
+  { id: "v17", title: "Przycisk WC wycięty w płytce", services: ["wykonczenia-lazienek", "ukladanie-plytek"] },
+  { id: "v18", title: "Gres wielkoformatowy w łazience", services: ["ukladanie-plytek", "wykonczenia-lazienek"] },
   { id: "v05", title: "Farby strukturalne i tynki dekoracyjne", services: ["tynki-dekoracyjne"] },
   { id: "v10", title: "Układanie gresu i płytek", services: ["ukladanie-plytek"] },
   { id: "v13", title: "Sufit podwieszany na poddaszu", services: ["sufity-podwieszane"] },
