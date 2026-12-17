@@ -67,7 +67,7 @@ rozbudowany tekst z nagłówkami H2, FAQ i schema, nie same kafelki.
 - Instagram `@dro_bud`, TikTok `@drobud` (`site.social`), ikony i karty w `src/components/social.tsx`
 - Oferty pracy: `src/data/jobs.ts` (glazurnik, `validThrough` 2027-02-28) → `/praca/` z JobPosting schema;
   „Aplikuj” ustawia stanowisko w formularzu przez `?stanowisko=`; zgłoszenia idą na `MAIL_TO` w `send.php`
-- Popup przedświątecznego sprzątania: `src/components/HolidayPopup.tsx` (do 24.12.2026, po 6 s, raz na 3 dni,
+- Popup przedświątecznego sprzątania usunięty 17.12.2026 na prośbę klienta (komponent skasowany, commit bdd7612)
   nie na formularzach); po świętach usunąć z `layout.tsx` albo zmienić datę i treść
 - Hero: `src/components/HeroSlider.tsx` (6 zdjęć realizacji)
 
